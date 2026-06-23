@@ -1,0 +1,2 @@
+# A-Machine-learning-project-using-customer_shopping_behavior-dataset-in-anaconda-software
+This is a data science project designed to understand the shopping patterns of customers. This was done using Jupyter Notebook in the Anaconda environment. This project helps in making decisions necessary for business growth by analyzing the age, gender, items purchased, amount spent, and their location of customers.
