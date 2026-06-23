@@ -1,0 +1,29 @@
+#importing libraries
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+df=pd.read_csv("customer_shopping_behavior.csv")
+df
+# 3.1 It gives no.of rows and cloumns
+df.shape
+# 3.2 Information about the non-null values of all the columns
+df.info()
+# 3.3 Finding missing values
+df.isnull().sum()
+# 3.4 finding duplicates
+df.duplicated().sum()
+# 3.5 Displaying the column names in the given dataset
+df.columns
+# 4.1 Descriptive Statistics
+df.describe().T
+# 4.2 Boxplot to identify outliers
+for i in df.select_dtypes(include='number').columns:
+    sns.boxplot(data=df,x=i)
+    plt.show()
+# 4.4 correlation matrix
+s=df.select_dtypes(include='number').corr()
+s
+# 4.5 To produce heatmap
+sns.heatmap(s,annot=True)
+plt.figure(figsize=(15,15)) #To improve the figure size
